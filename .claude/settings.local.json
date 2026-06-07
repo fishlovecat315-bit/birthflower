@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(npx create-next-app@latest *)",
+      "Bash(cp -r temp-birthflower/* .)",
+      "Bash(cp temp-birthflower/.* .)",
+      "Bash(rm -rf temp-birthflower)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/en)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000/en)",
+      "Bash(curl -s -o /dev/null -w \"GET / HTTP: %{http_code}\\\\n\" http://localhost:3001)",
+      "Bash(curl -s -o /dev/null -w \"GET /en HTTP: %{http_code}\\\\n\" http://localhost:3001/en)",
+      "Bash(curl -s -o /dev/null -w \"GET /en/generator HTTP: %{http_code}\\\\n\" http://localhost:3001/en/generator)",
+      "Bash(curl -s -o /dev/null -w \"GET /en/flowers/january HTTP: %{http_code}\\\\n\" http://localhost:3001/en/flowers/january)",
+      "Bash(curl -s http://localhost:3001/en)",
+      "Bash(curl -s http://localhost:3001/en/generator/1-1)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:3001/en/api/og?month=1&day=1\")",
+      "Bash(curl *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(pkill -f \"next\")",
+      "Bash(kill -9 22140)",
+      "Bash(pkill -9 -f \"next\")",
+      "PowerShell(Get-Process *)",
+      "PowerShell($ownerPid = \\(Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue | Select-Object -First 1\\).OwningProcess; if \\($ownerPid\\) { $proc = Get-Process -Id $ownerPid -ErrorAction SilentlyContinue; Stop-Process -Id $ownerPid -Force; Write-Output \"Killed $\\($proc.ProcessName\\) \\(PID $ownerPid\\) on port 3000\" } else { Write-Output \"Port 3000 is free\" })",
+      "Bash(echo \"/ → $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/\\)\")",
+      "Bash(echo \"/en → $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/en\\)\")",
+      "Bash(echo \"/zh → $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/zh\\)\")",
+      "Bash(echo \"/en/flowers/june → $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/en/flowers/june\\)\")",
+      "Bash(echo \"/en/generator/10-31 → $\\(curl -s -o /dev/null -w '%{http_code}' http://localhost:3001/en/generator/10-31\\)\")",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
